@@ -1,0 +1,10 @@
+{"instruction": "Translate the following English sentence to French.", "input": "I love machine learning.", "output": "J'adore l'apprentissage automatique."}
+{"instruction": "What is the capital of India?", "input": "", "output": "The capital of India is New Delhi."}
+{"instruction": "Summarize the following text.", "input": "Large language models are powerful tools for natural language processing. They can be fine-tuned for specific tasks.", "output": "Large language models can be fine-tuned for specific NLP tasks."}
+{"instruction": "Solve the math problem.", "input": "12 + 8 * 2", "output": "The answer is 28."}
+{"instruction": "Classify the sentiment of the text as Positive, Negative, or Neutral.", "input": "The movie was absolutely fantastic!", "output": "Positive"}
+{"instruction": "Write a short poem about AI.", "input": "", "output": "In circuits deep, it learns to see,\nA mind of code, curiosity.\nThrough data vast, it finds its way,\nThe dawn of thought in bright array."}
+{"instruction": "Convert the following temperature from Celsius to Fahrenheit.", "input": "25", "output": "77°F"}
+{"instruction": "Generate a question based on the topic: space exploration.", "input": "", "output": "What are the benefits of human settlement on Mars?"}
+{"instruction": "Identify the language of the given text.", "input": "Hola, ¿cómo estás?", "output": "Spanish"}
+{"instruction": "Explain the difference between supervised and unsupervised learning.", "input": "", "output": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data."}
