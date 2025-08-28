@@ -2,6 +2,9 @@
 
 This project demonstrates **parameter-efficient fine-tuning** of Large Language Models (LLMs) using **LoRA (Low-Rank Adaptation)** and **QLoRA (Quantized LoRA)**. The experiments were conducted on the **Mini-Alpaca dataset**, showcasing efficient methods to adapt pretrained models for instruction-following tasks while minimizing compute and memory requirements.  
 
+## 👨‍💻 Author  
+Shikhar Bhargava (pirates04) 
+
 ---
 
 ## 🔑 Key Highlights
@@ -42,7 +45,3 @@ Results:
 Achieved performance close to LoRA while being more hardware-friendly.
 
 
-👨‍💻 Author
-
-Shikhar Bhargava (pirates04)
-Generative AI | LLM Fine-Tuning | MLOps | Instruction-Tuned Models
